@@ -1,0 +1,30 @@
+body {
+
+    background: #f4f6f9;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.card {
+
+    border: none;
+
+    border-radius: 15px;
+}
+
+#seccionFormulario {
+
+    display: none;
+}
+
+.btn {
+
+    border-radius: 10px;
+}
+
+.table {
+
+    border-radius: 10px;
+
+    overflow: hidden;
+}
